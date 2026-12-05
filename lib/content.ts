@@ -180,7 +180,7 @@ export const identity = {
   // First 8 characters of the PDF's SHA-256. Download links carry it as ?v=,
   // so a new resume gets a new URL and no browser serves a cached copy. The
   // content guard (check m) fails the build until it matches the PDF.
-  resumeVersion: "c61849f3",
+  resumeVersion: "cd322170",
   resumeFileName: "Faraz-Ali-Resume.pdf",
   // Optimised WebP headshot (1024×1024). Source PNG kept in public/images/.
   headshotPath: "/images/faraz-ali.webp",
