@@ -18,7 +18,7 @@ https://faraz-website.vercel.app.
   impact page.
 - **Selected Work**: a full-width, drifting carousel of four case studies,
   each with a rendered preview of the PDF's first page.
-- **Built**: "Prototypes I've built" as four expanding cards, Signal first;
+- **Built**: "Prototypes I've built" as five expanding cards, Signal first;
   open, each shows its description and links.
 - **Experience**: a sticky heading beside a numbered timeline; from lg the
   sticky side shows the Domains of the role being read. Each role shows the

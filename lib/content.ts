@@ -427,8 +427,8 @@ export const caseStudies: CaseStudy[] = [
 
 // ---------------------------------------------------------------------------
 // Prototypes and side projects (the "Built" section). Signal is the flagship;
-// the rest are secondary cards. Signal's subtitle and highlights and Cairn's
-// description follow the resume; the other descriptions are the owner's,
+// the rest are secondary cards. Signal's subtitle and highlights follow the
+// resume; the other descriptions are the owner's,
 // verbatim — no usage/adoption numbers (these are side projects).
 // ---------------------------------------------------------------------------
 export type Project = {
@@ -449,8 +449,6 @@ export type Project = {
   screenshot?: { src: string; alt: string };
   /** MCP connector URL, shown with a copy button (pasted, not clicked). */
   mcpEndpoint?: string;
-  /** Shared demo-workspace login, shown with copy buttons. */
-  login?: { email: string; password: string };
 };
 
 export const projects: Project[] = [
@@ -484,7 +482,6 @@ export const projects: Project[] = [
     demo: "https://model-context-protocol-mcp-with-nex-eight-blush.vercel.app",
     mcpEndpoint:
       "https://model-context-protocol-mcp-with-nex-eight-blush.vercel.app/api/w/rx1a9DUgp-Ha_T78YMFK2yQ42rWn7k9l7uYAyJSUeI4/mcp",
-    login: { email: "demo@brightfield.example", password: "Brightfield-9297b137" },
   },
   {
     name: "Vocab Coach",
@@ -496,25 +493,20 @@ export const projects: Project[] = [
     demo: "https://vocab-coach-smoky.vercel.app/",
   },
   {
+    name: "AI Storefront",
+    // REVIEW(Faraz): tagline and description drafted from the repo README.
+    tagline: "AI · Creator storefront",
+    description:
+      "A mobile-first AI store builder for Indian creators who are new to selling online: a few lines about what you do become a pre-launch store, with a bio and 2 to 4 product ideas priced from real price research, ready to edit, publish and share on WhatsApp.",
+    repo: "https://github.com/FarazO7/ai-storefront",
+    demo: "https://ai-storefront-nine.vercel.app",
+  },
+  {
     name: "engagR",
     tagline: "Growth CRM · D2C",
     description:
       "Event-driven growth CRM for D2C — captures user events, flags where people drop off, and auto-generates personalised re-engagement across email, WhatsApp, and SMS, with A/B testing built in.",
     repo: "https://github.com/FarazO7/journey-mapper",
-  },
-  {
-    name: "Cairn",
-    tagline: "RAG · Coaching assistant",
-    description:
-      "A RAG coaching assistant prototype that grounds its answers in a custom corpus using cosine-similarity embedding search.",
-    repo: "https://github.com/FarazO7/cairn",
-  },
-  {
-    name: "Application Desk",
-    tagline: "Agentic · Job search",
-    description:
-      "An agentic job-search assistant — finds relevant roles, drafts tailored applications, and schedules sends, on FastAPI, MongoDB, OpenAI, and Gmail.",
-    repo: "https://github.com/FarazO7/job-apply-assistant-1",
   },
 ];
 
