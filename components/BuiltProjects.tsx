@@ -142,38 +142,19 @@ function ProjectCard({
                 <span className="sr-only">(opens in a new tab)</span>
               </a>
             </div>
-            {(project.mcpEndpoint || project.login) && (
-              <dl className="mt-5 space-y-1 text-sm text-muted">
-                {project.mcpEndpoint && (
-                  <div className="sm:flex sm:items-center sm:gap-2">
-                    <dt className="shrink-0">MCP endpoint:</dt>
-                    {/* One line, cut in the middle so "/mcp" stays; the button copies the whole URL. */}
-                    <dd className="flex min-w-0 items-center">
-                      <code className="flex min-w-0 font-mono text-xs text-ink">
-                        <span className="truncate">{project.mcpEndpoint.slice(0, -12)}</span>
-                        <span className="shrink-0">{project.mcpEndpoint.slice(-12)}</span>
-                      </code>
-                      <CopyButton text={project.mcpEndpoint} label="MCP endpoint" />
-                    </dd>
-                  </div>
-                )}
-                {project.login && (
-                  // Inline flow: it breaks only between the label, the email and the password.
-                  <div>
-                    <dt className="mr-2 inline whitespace-nowrap">Test login:</dt>
-                    <dd className="inline">
-                      <span className="whitespace-nowrap">
-                        <code className="font-mono text-xs text-ink">{project.login.email}</code>
-                        <CopyButton text={project.login.email} label="test email" />
-                      </span>{" "}
-                      <span aria-hidden>/</span>{" "}
-                      <span className="whitespace-nowrap">
-                        <code className="font-mono text-xs text-ink">{project.login.password}</code>
-                        <CopyButton text={project.login.password} label="test password" />
-                      </span>
-                    </dd>
-                  </div>
-                )}
+            {project.mcpEndpoint && (
+              <dl className="mt-5 text-sm text-muted">
+                <div className="sm:flex sm:items-center sm:gap-2">
+                  <dt className="shrink-0">MCP endpoint:</dt>
+                  {/* One line, cut in the middle so "/mcp" stays; the button copies the whole URL. */}
+                  <dd className="flex min-w-0 items-center">
+                    <code className="flex min-w-0 font-mono text-xs text-ink">
+                      <span className="truncate">{project.mcpEndpoint.slice(0, -12)}</span>
+                      <span className="shrink-0">{project.mcpEndpoint.slice(-12)}</span>
+                    </code>
+                    <CopyButton text={project.mcpEndpoint} label="MCP endpoint" />
+                  </dd>
+                </div>
               </dl>
             )}
           </div>

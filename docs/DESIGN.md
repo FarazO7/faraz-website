@@ -99,11 +99,11 @@ stands between them and the content.
    numerals, every tile linking to its impact page. Heading, tabs and tiles
    fit one screen at 1366×768. Panels share one grid cell, so switching never
    moves the page.
-4. **Built:** six expanding cards; closed, the name and a faint index; open
+4. **Built:** five expanding cards; closed, the name and a faint index; open
    (hover intent, or the header button), the description above the links,
    every card at one measured height (`--built-open`). One open at a time;
-   it stays open when the pointer leaves. An MCP endpoint and a test login
-   (ProofFlow) sit under the buttons as small muted lines with copy buttons.
+   it stays open when the pointer leaves. An MCP endpoint (ProofFlow) sits
+   under the buttons as a small muted line with a copy button.
 5. **Selected Work:** a full-width carousel (`Carousel.tsx`: a continuous
    drift at `DRIFT_PX_PER_S` over aria-hidden, inert copies, prev/next,
    pause/play, with the pause rules) of case-study cards; card widths follow
